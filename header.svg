@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 200" width="846" height="200" role="img" aria-label="Juan González. Platform engineering, security, AI infrastructure. Barcelona.">
+  <style>
+    .name { font: 800 62px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1.5px; fill: #ffffff; }
+    .tag { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; }
+    .loc { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 3px; fill: #8b949e; }
+    .node { animation: pulse 3.6s ease-in-out infinite; }
+    .n2 { animation-delay: 1.2s; }
+    .n3 { animation-delay: 2.4s; }
+    .shine { animation: sweep 3.2s linear infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    @keyframes sweep { from { transform: translateX(-200px); } to { transform: translateX(860px); } }
+    @media (prefers-reduced-motion: reduce) { .node, .shine { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#30363d"/>
+    </pattern>
+    <linearGradient id="glint" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bar"><rect x="40" y="160" width="766" height="5" rx="2.5"/></clipPath>
+  </defs>
+
+  <rect width="846" height="200" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="845" height="199" rx="11.5" fill="none" stroke="#30363d"/>
+
+  <rect x="542" y="34" width="264" height="88" fill="url(#dots)"/>
+  <g>
+    <circle class="node" cx="589" cy="59" r="4" fill="#58a6ff"/>
+    <circle class="node n2" cx="677" cy="81" r="4" fill="#ff7b72"/>
+    <circle class="node n3" cx="765" cy="37" r="4" fill="#7ee787"/>
+    <circle class="node n2" cx="743" cy="103" r="4" fill="#58a6ff"/>
+    <circle class="node n3" cx="611" cy="103" r="4" fill="#ff7b72"/>
+    <circle class="node" cx="699" cy="37" r="4" fill="#7ee787"/>
+  </g>
+
+  <text class="name" x="38" y="96">Juan González</text>
+  <text class="tag" x="40" y="134">
+    <tspan fill="#58a6ff">PLATFORM ENGINEERING</tspan>
+    <tspan fill="#484f58" dx="8">/</tspan>
+    <tspan fill="#ff7b72" dx="8">SECURITY</tspan>
+    <tspan fill="#484f58" dx="8">/</tspan>
+    <tspan fill="#7ee787" dx="8">AI INFRASTRUCTURE</tspan>
+  </text>
+  <text class="loc" x="806" y="134" text-anchor="end">BARCELONA</text>
+
+  <g clip-path="url(#bar)">
+    <rect x="40" y="160" width="330" height="5" fill="#58a6ff"/>
+    <rect x="370" y="160" width="218" height="5" fill="#ff7b72"/>
+    <rect x="588" y="160" width="218" height="5" fill="#7ee787"/>
+    <rect class="shine" x="0" y="160" width="160" height="5" fill="url(#glint)"/>
+  </g>
+</svg>
